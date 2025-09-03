@@ -1,0 +1,3932 @@
+{
+  "code": 200,
+  "result": [
+    {
+      "game_id": 37197927,
+      "tournament_id": 37796017,
+      "tournament_logo": "",
+      "status": 2,
+      "id": 38036742,
+      "enable_parlay": 1,
+      "game_name": "无畏契约",
+      "match_name": "Apeks - VS - Pcific Esports",
+      "match_short_name": "Apeks - VS - Pcific Esports",
+      "start_time": "2024-09-16 00:00:00",
+      "end_time": "2024-09-16 10:00:00",
+      "round": "bo5",
+      "tournament_name": "无畏契约晋升赛EMEA",
+      "tournament_short_name": "VALORANT Champions Tour Ascension EMEA",
+      "team": [
+        {
+          "team_id": 37728823,
+          "team_logo": "/file/fff3e60ebb48780d490e59d86d57cdd3.png",
+          "team_name": "Apeks",
+          "team_short_name": "Apeks",
+          "score": {
+            "manualControlData": {
+              "teamAScore": 0,
+              "teamBScore": 0,
+              "data": {
+                "1": {
+                  "status": 2,
+                  "time": "2024-09-16 02:58:14",
+                  "cmDate": "2024-09-16 00:11:25",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "2": {
+                  "status": 2,
+                  "time": "2024-09-16 01:37:04",
+                  "cmDate": "2024-09-16 01:32:35",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "3": {
+                  "status": 2,
+                  "time": "2024-09-16 00:55:37",
+                  "cmDate": "2024-09-16 02:14:02",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "4": {
+                  "status": 1,
+                  "time": "2024-09-16 00:00:40",
+                  "cmDate": "2024-09-16 03:09:39",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "5": {
+                  "status": 0,
+                  "time": "2024-09-16 00:00:00",
+                  "cmDate": "",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                }
+              },
+              "currentIndex": 4
+            },
+            "r1": 0,
+            "r2": 1,
+            "r3": 0,
+            "r4": 0,
+            "r5": 0,
+            "total": 1
+          },
+          "pos": 1,
+          "id": 38036743,
+          "match_id": 38036742
+        },
+        {
+          "team_id": 37880217,
+          "team_logo": "/file/efb0bd401ef764a7ab33f158432b91d4.png",
+          "team_name": "Pcific Esports",
+          "team_short_name": "Pcific Esports",
+          "score": {
+            "manualControlData": {
+              "teamAScore": 0,
+              "teamBScore": 0,
+              "data": {
+                "1": {
+                  "status": 2,
+                  "time": "2024-09-16 02:58:14",
+                  "cmDate": "2024-09-16 00:11:25",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "2": {
+                  "status": 2,
+                  "time": "2024-09-16 01:37:04",
+                  "cmDate": "2024-09-16 01:32:35",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "3": {
+                  "status": 2,
+                  "time": "2024-09-16 00:55:37",
+                  "cmDate": "2024-09-16 02:14:02",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "4": {
+                  "status": 1,
+                  "time": "2024-09-16 00:00:40",
+                  "cmDate": "2024-09-16 03:09:39",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "5": {
+                  "status": 0,
+                  "time": "2024-09-16 00:00:00",
+                  "cmDate": "",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                }
+              },
+              "currentIndex": 4
+            },
+            "r1": 1,
+            "r2": 0,
+            "r3": 1,
+            "r4": 0,
+            "r5": 0,
+            "total": 2
+          },
+          "pos": 2,
+          "id": 38036744,
+          "match_id": 38036742
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16857,
+          "value": "",
+          "win": -1,
+          "status": 2,
+          "bet_limit": [
+            10,
+            3000
+          ],
+          "last_update": "1726429146",
+          "match_stage": "final",
+          "match_name": "Apeks - VS - Pcific Esports",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60386194,
+          "odds_id": 60386194,
+          "team_id": 37728823,
+          "name": "Apeks",
+          "match_id": 38036742,
+          "odds": "3.32",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16857,
+          "value": "",
+          "win": -1,
+          "status": 2,
+          "bet_limit": [
+            10,
+            3000
+          ],
+          "last_update": "1726429146",
+          "match_stage": "final",
+          "match_name": "Apeks - VS - Pcific Esports",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60386195,
+          "odds_id": 60386195,
+          "team_id": 37880217,
+          "name": "Pcific Esports",
+          "match_id": 38036742,
+          "odds": "1.30",
+          "tag": "win"
+        }
+      ],
+      "play_count": "229"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 24006,
+      "tournament_logo": "/file/d4ab5417a0b4dcb2db6f8aebb2481098.png",
+      "status": 2,
+      "id": 38034894,
+      "enable_parlay": 1,
+      "game_name": "CS2",
+      "match_name": "Liquid - VS - Vitality",
+      "match_short_name": "Liquid - VS - Vitality",
+      "start_time": "2024-09-16 01:25:00",
+      "end_time": "2024-09-16 05:10:00",
+      "round": "bo3",
+      "tournament_name": "ESL职业联赛",
+      "tournament_short_name": "ESL Pro League",
+      "team": [
+        {
+          "team_id": 16278,
+          "team_logo": "/file/009bdc63a506ec76da6b1076a38d8bbc.png",
+          "team_name": "Liquid",
+          "team_short_name": "Liquid",
+          "score": {
+            "manualControlData": {
+              "teamAScore": 0,
+              "teamBScore": 0,
+              "data": {
+                "1": {
+                  "status": 2,
+                  "time": "2024-09-16 00:56:14",
+                  "cmDate": "2024-09-16 02:34:35",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "2": {
+                  "status": 0,
+                  "time": "2024-09-16 00:54:05",
+                  "cmDate": "2024-09-16 03:30:49",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "3": {
+                  "status": 0,
+                  "time": "2024-09-16 00:00:00",
+                  "cmDate": "",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                }
+              },
+              "currentIndex": 2
+            },
+            "r1": 1,
+            "r2": 0,
+            "r3": 0,
+            "total": 1
+          },
+          "pos": 1,
+          "id": 38034895,
+          "match_id": 38034894
+        },
+        {
+          "team_id": 1957304,
+          "team_logo": "/file/5b6104da3a521045f4657390b28c7109.png",
+          "team_name": "Vitality",
+          "team_short_name": "Vitality",
+          "score": {
+            "manualControlData": {
+              "teamAScore": 0,
+              "teamBScore": 0,
+              "data": {
+                "1": {
+                  "status": 2,
+                  "time": "2024-09-16 00:56:14",
+                  "cmDate": "2024-09-16 02:34:35",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "2": {
+                  "status": 0,
+                  "time": "2024-09-16 00:54:05",
+                  "cmDate": "2024-09-16 03:30:49",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "3": {
+                  "status": 0,
+                  "time": "2024-09-16 00:00:00",
+                  "cmDate": "",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                }
+              },
+              "currentIndex": 2
+            },
+            "r1": 0,
+            "r2": 1,
+            "r3": 0,
+            "total": 1
+          },
+          "pos": 2,
+          "id": 38034896,
+          "match_id": 38034894
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            6000
+          ],
+          "last_update": "1726430051",
+          "match_stage": "final",
+          "match_name": "Liquid - VS - Vitality",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60342253,
+          "odds_id": 60342253,
+          "team_id": 1957304,
+          "name": "Vitality",
+          "match_id": 38034894,
+          "odds": "1.28",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            6000
+          ],
+          "last_update": "1726430051",
+          "match_stage": "final",
+          "match_name": "Liquid - VS - Vitality",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60342252,
+          "odds_id": 60342252,
+          "team_id": 16278,
+          "name": "Liquid",
+          "match_id": 38034894,
+          "odds": "3.46",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 4,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726421409",
+          "match_stage": "final",
+          "match_name": "Liquid - VS - Vitality",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60342265,
+          "odds_id": 60342265,
+          "team_id": 1957304,
+          "name": "Vitality",
+          "match_id": 38034894,
+          "odds": "1.66",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 4,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726421409",
+          "match_stage": "final",
+          "match_name": "Liquid - VS - Vitality",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60342264,
+          "odds_id": 60342264,
+          "team_id": 16278,
+          "name": "Liquid",
+          "match_id": 38034894,
+          "odds": "2.14",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 4,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726421409",
+          "match_stage": "final",
+          "match_name": "Liquid - VS - Vitality",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60342266,
+          "odds_id": 60342266,
+          "team_id": 16278,
+          "name": "Liquid",
+          "match_id": 38034894,
+          "odds": "2.08",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 4,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726421409",
+          "match_stage": "final",
+          "match_name": "Liquid - VS - Vitality",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60342267,
+          "odds_id": 60342267,
+          "team_id": 1957304,
+          "name": "Vitality",
+          "match_id": 38034894,
+          "odds": "1.72",
+          "tag": "win"
+        }
+      ],
+      "play_count": "289"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 520277,
+      "tournament_logo": "/file/9c3ecef966aeb3eb14e12c8e9e71398b.png",
+      "status": 2,
+      "id": 38036524,
+      "enable_parlay": 0,
+      "game_name": "CS2",
+      "match_name": "FLuffy Gangsters - VS - Copenhagen Wolves",
+      "match_short_name": "FLuffy Gangsters - VS - Copenhagen Wolves",
+      "start_time": "2024-09-16 02:30:00",
+      "end_time": "2024-09-16 08:30:00",
+      "round": "bo3",
+      "tournament_name": "ESEA Advanced - 欧洲",
+      "tournament_short_name": "ESEA Advanced Europe",
+      "team": [
+        {
+          "team_id": 195373,
+          "team_logo": "/file/acaa36e28f03e1b35b3c78898296342d.png",
+          "team_name": "FLuffy Gangsters",
+          "team_short_name": "FLuffy Gangsters",
+          "score": {
+            "r1": 0,
+            "r2": 0,
+            "r3": 0,
+            "total": 0
+          },
+          "pos": 1,
+          "id": 38036525,
+          "match_id": 38036524
+        },
+        {
+          "team_id": 37905504,
+          "team_logo": "/file/96153ddc1b99c7032b378c1c54f96c65.png",
+          "team_name": "Copenhagen Wolves",
+          "team_short_name": "Copenhagen Wolves",
+          "score": {
+            "r1": 1,
+            "r2": 0,
+            "r3": 0,
+            "total": 1
+          },
+          "pos": 2,
+          "id": 38036526,
+          "match_id": 38036524
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            3000
+          ],
+          "last_update": "1726430094",
+          "match_stage": "final",
+          "match_name": "FLuffy Gangsters - VS - Copenhagen Wolves",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60373323,
+          "odds_id": 60373323,
+          "team_id": 37905504,
+          "name": "Copenhagen Wolves",
+          "match_id": 38036524,
+          "odds": "1.30",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            3000
+          ],
+          "last_update": "1726430094",
+          "match_stage": "final",
+          "match_name": "FLuffy Gangsters - VS - Copenhagen Wolves",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60373322,
+          "odds_id": 60373322,
+          "team_id": 195373,
+          "name": "FLuffy Gangsters",
+          "match_id": 38036524,
+          "odds": "3.32",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 4,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726429297",
+          "match_stage": "final",
+          "match_name": "FLuffy Gangsters - VS - Copenhagen Wolves",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60373334,
+          "odds_id": 60373334,
+          "team_id": 195373,
+          "name": "FLuffy Gangsters",
+          "match_id": 38036524,
+          "odds": "2.03",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 4,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726429297",
+          "match_stage": "final",
+          "match_name": "FLuffy Gangsters - VS - Copenhagen Wolves",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60373335,
+          "odds_id": 60373335,
+          "team_id": 37905504,
+          "name": "Copenhagen Wolves",
+          "match_id": 38036524,
+          "odds": "1.75",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 4,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726429297",
+          "match_stage": "final",
+          "match_name": "FLuffy Gangsters - VS - Copenhagen Wolves",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60373336,
+          "odds_id": 60373336,
+          "team_id": 195373,
+          "name": "FLuffy Gangsters",
+          "match_id": 38036524,
+          "odds": "1.88",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 4,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726429297",
+          "match_stage": "final",
+          "match_name": "FLuffy Gangsters - VS - Copenhagen Wolves",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60373337,
+          "odds_id": 60373337,
+          "team_id": 37905504,
+          "name": "Copenhagen Wolves",
+          "match_id": 38036524,
+          "odds": "1.88",
+          "tag": "win"
+        }
+      ],
+      "play_count": "277"
+    },
+    {
+      "game_id": 37197927,
+      "tournament_id": 37796009,
+      "tournament_logo": "",
+      "status": 2,
+      "id": 38037034,
+      "enable_parlay": 1,
+      "game_name": "无畏契约",
+      "match_name": "RETA Esports - VS - Galorys",
+      "match_short_name": "RETA Esports - VS - Galorys",
+      "start_time": "2024-09-16 02:54:00",
+      "end_time": "2024-09-16 06:39:00",
+      "round": "bo3",
+      "tournament_name": "无畏契约晋升赛美洲",
+      "tournament_short_name": "VALORANT Champions Tour Ascension Americas",
+      "team": [
+        {
+          "team_id": 37776543,
+          "team_logo": "/file/87f56f8c9c9bdd6140ee7433b2f3bf60.png",
+          "team_name": "RETA Esports",
+          "team_short_name": "RETA Esports",
+          "score": {
+            "manualControlData": {
+              "teamAScore": 0,
+              "teamBScore": 0,
+              "data": {
+                "1": {
+                  "status": 1,
+                  "time": "2024-09-16 00:00:00",
+                  "cmDate": "2024-09-16 02:58:55",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "2": {
+                  "status": 0,
+                  "time": "2024-09-16 00:00:00",
+                  "cmDate": "",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "3": {
+                  "status": 0,
+                  "time": "2024-09-16 00:00:00",
+                  "cmDate": "",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                }
+              },
+              "currentIndex": 1
+            }
+          },
+          "pos": 1,
+          "id": 38037035,
+          "match_id": 38037034
+        },
+        {
+          "team_id": 37912364,
+          "team_logo": "/file/3ebbd93f8881149bdfb6a38feb500f16.png",
+          "team_name": "Galorys",
+          "team_short_name": "Galorys",
+          "score": {
+            "manualControlData": {
+              "teamAScore": 0,
+              "teamBScore": 0,
+              "data": {
+                "1": {
+                  "status": 1,
+                  "time": "2024-09-16 00:00:00",
+                  "cmDate": "2024-09-16 02:58:55",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "2": {
+                  "status": 0,
+                  "time": "2024-09-16 00:00:00",
+                  "cmDate": "",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                },
+                "3": {
+                  "status": 0,
+                  "time": "2024-09-16 00:00:00",
+                  "cmDate": "",
+                  "teamAScore": 0,
+                  "teamBScore": 0
+                }
+              },
+              "currentIndex": 1
+            }
+          },
+          "pos": 2,
+          "id": 38037036,
+          "match_id": 38037034
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16857,
+          "value": "",
+          "win": -1,
+          "status": 2,
+          "bet_limit": [
+            10,
+            3000
+          ],
+          "last_update": "1726429955",
+          "match_stage": "final",
+          "match_name": "RETA Esports - VS - Galorys",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60401135,
+          "odds_id": 60401135,
+          "team_id": 37776543,
+          "name": "RETA Esports",
+          "match_id": 38037034,
+          "odds": "2.81",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16857,
+          "value": "",
+          "win": -1,
+          "status": 2,
+          "bet_limit": [
+            10,
+            3000
+          ],
+          "last_update": "1726429955",
+          "match_stage": "final",
+          "match_name": "RETA Esports - VS - Galorys",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60401136,
+          "odds_id": 60401136,
+          "team_id": 37912364,
+          "name": "Galorys",
+          "match_id": 38037034,
+          "odds": "1.40",
+          "tag": "win"
+        }
+      ],
+      "play_count": "139"
+    },
+    {
+      "game_id": 221800,
+      "tournament_id": 37582999,
+      "tournament_logo": "/file/f13adb6f74a51646e8314408b5db8ed7.png",
+      "status": 1,
+      "id": 38037481,
+      "enable_parlay": 1,
+      "game_name": "火箭联盟",
+      "match_name": "Team BDS - VS - Team Falcons",
+      "match_short_name": "Team BDS - VS - Team Falcons",
+      "start_time": "2024-09-16 04:30:00",
+      "end_time": "2024-09-16 18:30:00",
+      "round": "bo7",
+      "tournament_name": "RLCS世界锦标赛",
+      "tournament_short_name": "RLCS World Championship",
+      "team": [
+        {
+          "team_id": 36138959,
+          "team_logo": "/file/726ebda37faf351a920e661fa47856a9.png",
+          "team_name": "Team BDS",
+          "team_short_name": "Team BDS",
+          "score": {},
+          "pos": 1,
+          "id": 38037482,
+          "match_id": 38037481
+        },
+        {
+          "team_id": 37560474,
+          "team_logo": "/file/2d2b461cac0a41515bc77a45a6b6676e.png",
+          "team_name": "Team Falcons",
+          "team_short_name": "Team Falcons",
+          "score": {},
+          "pos": 2,
+          "id": 38037483,
+          "match_id": 38037481
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 221847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726429663",
+          "match_stage": "final",
+          "match_name": "Team BDS - VS - Team Falcons",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60408539,
+          "odds_id": 60408539,
+          "team_id": 37560474,
+          "name": "Team Falcons",
+          "match_id": 38037481,
+          "odds": "1.97",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 221847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726429663",
+          "match_stage": "final",
+          "match_name": "Team BDS - VS - Team Falcons",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60408538,
+          "odds_id": 60408538,
+          "team_id": 36138959,
+          "name": "Team BDS",
+          "match_id": 38037481,
+          "odds": "1.80",
+          "tag": "win"
+        }
+      ],
+      "play_count": "8"
+    },
+    {
+      "game_id": 1072049,
+      "tournament_id": 37750128,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38037388,
+      "enable_parlay": 1,
+      "game_name": "彩虹六号",
+      "match_name": "NiP - VS - E1 Sports",
+      "match_short_name": "Ninjas in Pyjamas - VS - E1 Sports",
+      "start_time": "2024-09-16 04:40:00",
+      "end_time": "2024-09-16 06:40:00",
+      "round": "bo1",
+      "tournament_name": "巴西联赛",
+      "tournament_short_name": "Brazil League",
+      "team": [
+        {
+          "team_id": 1080581,
+          "team_logo": "/file/452d6400e3ab1e38674bf0a0cbe92354.png",
+          "team_name": "NiP",
+          "team_short_name": "Ninjas in Pyjamas",
+          "score": {},
+          "pos": 1,
+          "id": 38037389,
+          "match_id": 38037388
+        },
+        {
+          "team_id": 37831320,
+          "team_logo": "/file/2740735189896cde2d692d26ae263f55.png",
+          "team_name": "E1 Sports",
+          "team_short_name": "E1 Sports",
+          "score": {},
+          "pos": 2,
+          "id": 38037390,
+          "match_id": 38037388
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 1072674,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726416492",
+          "match_stage": "final",
+          "match_name": "NiP - VS - E1 Sports",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60403282,
+          "odds_id": 60403282,
+          "team_id": 1080581,
+          "name": "NiP",
+          "match_id": 38037388,
+          "odds": "1.86",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 1072674,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726416492",
+          "match_stage": "final",
+          "match_name": "NiP - VS - E1 Sports",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60403283,
+          "odds_id": 60403283,
+          "team_id": 37831320,
+          "name": "E1 Sports",
+          "match_id": 38037388,
+          "odds": "1.90",
+          "tag": "win"
+        }
+      ],
+      "play_count": "1"
+    },
+    {
+      "game_id": 70,
+      "tournament_id": 38033341,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38037094,
+      "enable_parlay": 0,
+      "game_name": "英雄联盟",
+      "match_name": "WAP Esports - VS - paiN Academy",
+      "match_short_name": "WAP Esports - VS - paiN Academy",
+      "start_time": "2024-09-16 05:00:00",
+      "end_time": "2024-09-16 07:00:00",
+      "round": "bo1",
+      "tournament_name": "美洲挑战者联赛",
+      "tournament_short_name": "Americas Challengers",
+      "team": [
+        {
+          "team_id": 37581532,
+          "team_logo": "/file/41c1a6f672b521ed823d7578cd9fd40e.png",
+          "team_name": "WAP Esports",
+          "team_short_name": "WAP Esports",
+          "score": {},
+          "pos": 1,
+          "id": 38037095,
+          "match_id": 38037094
+        },
+        {
+          "team_id": 37334092,
+          "team_logo": "/file/ece9581eda57e622165c234610b6b211.png",
+          "team_name": "paiN Academy",
+          "team_short_name": "paiN Academy",
+          "score": {},
+          "pos": 2,
+          "id": 38037096,
+          "match_id": 38037094
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 18280,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726429869",
+          "match_stage": "final",
+          "match_name": "WAP Esports - VS - paiN Academy",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60403615,
+          "odds_id": 60403615,
+          "team_id": 37334092,
+          "name": "paiN Academy",
+          "match_id": 38037094,
+          "odds": "1.30",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 18280,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726429869",
+          "match_stage": "final",
+          "match_name": "WAP Esports - VS - paiN Academy",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60403614,
+          "odds_id": 60403614,
+          "team_id": 37581532,
+          "name": "WAP Esports",
+          "match_id": 38037094,
+          "odds": "3.27",
+          "tag": "win"
+        }
+      ],
+      "play_count": "61"
+    },
+    {
+      "game_id": 1072082,
+      "tournament_id": 2639466,
+      "tournament_logo": "/file/71e3bbc9e3c521538508bb2bf3477b18.png",
+      "status": 1,
+      "id": 38032756,
+      "enable_parlay": 1,
+      "game_name": "篮球",
+      "match_name": "拉斯维加斯王牌 - VS - 康乃狄阳光",
+      "match_short_name": "Las Vegas Aces - VS - Connecticut Sun",
+      "start_time": "2024-09-16 06:00:00",
+      "end_time": "2024-09-16 14:00:00",
+      "round": "bo4",
+      "tournament_name": "WNBA美国女子职业篮球联赛",
+      "tournament_short_name": "WNBA",
+      "team": [
+        {
+          "team_id": 2774680,
+          "team_logo": "/file/f2024fa7f0f75ae4a6f0284162fde62a.png",
+          "team_name": "拉斯维加斯王牌",
+          "team_short_name": "Las Vegas Aces",
+          "score": {},
+          "pos": 1,
+          "id": 38032757,
+          "match_id": 38032756
+        },
+        {
+          "team_id": 2774577,
+          "team_logo": "/file/81d74ef5c79a35e889186806f88b3d56.png",
+          "team_name": "康乃狄阳光",
+          "team_short_name": "Connecticut Sun",
+          "score": {},
+          "pos": 2,
+          "id": 38032758,
+          "match_id": 38032756
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 1279801,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            5000
+          ],
+          "last_update": "1726407519",
+          "match_stage": "final",
+          "match_name": "拉斯维加斯王牌 - VS - 康乃狄阳光",
+          "group_name": "获胜者(含加时)",
+          "group_short_name": "Winner (Inc. Overtime)",
+          "id": 60403150,
+          "odds_id": 60403150,
+          "team_id": 2774680,
+          "name": "拉斯维加斯王牌",
+          "match_id": 38032756,
+          "odds": "1.49",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 1279801,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            5000
+          ],
+          "last_update": "1726407519",
+          "match_stage": "final",
+          "match_name": "拉斯维加斯王牌 - VS - 康乃狄阳光",
+          "group_name": "获胜者(含加时)",
+          "group_short_name": "Winner (Inc. Overtime)",
+          "id": 60403151,
+          "odds_id": 60403151,
+          "team_id": 2774577,
+          "name": "康乃狄阳光",
+          "match_id": 38032756,
+          "odds": "2.63",
+          "tag": "win"
+        }
+      ],
+      "play_count": "18"
+    },
+    {
+      "game_id": 1072082,
+      "tournament_id": 2639466,
+      "tournament_logo": "/file/71e3bbc9e3c521538508bb2bf3477b18.png",
+      "status": 1,
+      "id": 38032759,
+      "enable_parlay": 1,
+      "game_name": "篮球",
+      "match_name": "西雅图风暴 - VS - 洛杉矶火花",
+      "match_short_name": "Seattle Storm - VS - Los Angeles Sparks",
+      "start_time": "2024-09-16 06:00:00",
+      "end_time": "2024-09-16 14:00:00",
+      "round": "bo4",
+      "tournament_name": "WNBA美国女子职业篮球联赛",
+      "tournament_short_name": "WNBA",
+      "team": [
+        {
+          "team_id": 2774689,
+          "team_logo": "/file/33fa8e833b15adf57aee9b6fd917649a.png",
+          "team_name": "西雅图风暴",
+          "team_short_name": "Seattle Storm",
+          "score": {},
+          "pos": 1,
+          "id": 38032760,
+          "match_id": 38032759
+        },
+        {
+          "team_id": 2774648,
+          "team_logo": "/file/bd17d4449982aaa6bd71296928a5152e.png",
+          "team_name": "洛杉矶火花",
+          "team_short_name": "Los Angeles Sparks",
+          "score": {},
+          "pos": 2,
+          "id": 38032761,
+          "match_id": 38032759
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 1279801,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            5000
+          ],
+          "last_update": "1726407140",
+          "match_stage": "final",
+          "match_name": "西雅图风暴 - VS - 洛杉矶火花",
+          "group_name": "获胜者(含加时)",
+          "group_short_name": "Winner (Inc. Overtime)",
+          "id": 60403115,
+          "odds_id": 60403115,
+          "team_id": 2774648,
+          "name": "洛杉矶火花",
+          "match_id": 38032759,
+          "odds": "4.07",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 1279801,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            5000
+          ],
+          "last_update": "1726407140",
+          "match_stage": "final",
+          "match_name": "西雅图风暴 - VS - 洛杉矶火花",
+          "group_name": "获胜者(含加时)",
+          "group_short_name": "Winner (Inc. Overtime)",
+          "id": 60403114,
+          "odds_id": 60403114,
+          "team_id": 2774689,
+          "name": "西雅图风暴",
+          "match_id": 38032759,
+          "odds": "1.24",
+          "tag": "win"
+        }
+      ],
+      "play_count": "18"
+    },
+    {
+      "game_id": 1072082,
+      "tournament_id": 2639466,
+      "tournament_logo": "/file/71e3bbc9e3c521538508bb2bf3477b18.png",
+      "status": 1,
+      "id": 38032762,
+      "enable_parlay": 1,
+      "game_name": "篮球",
+      "match_name": "芝加哥天空 - VS - 凤凰城水星",
+      "match_short_name": "Chicago Sky - VS - Phoenix Mercury",
+      "start_time": "2024-09-16 06:00:00",
+      "end_time": "2024-09-16 14:00:00",
+      "round": "bo4",
+      "tournament_name": "WNBA美国女子职业篮球联赛",
+      "tournament_short_name": "WNBA",
+      "team": [
+        {
+          "team_id": 2774549,
+          "team_logo": "/file/b7964e38d32fa0878e5b323fdac20560.png",
+          "team_name": "芝加哥天空",
+          "team_short_name": "Chicago Sky",
+          "score": {},
+          "pos": 1,
+          "id": 38032763,
+          "match_id": 38032762
+        },
+        {
+          "team_id": 2774669,
+          "team_logo": "/file/5af342f690721a6339dc8d128bcb8fda.png",
+          "team_name": "凤凰城水星",
+          "team_short_name": "Phoenix Mercury",
+          "score": {},
+          "pos": 2,
+          "id": 38032764,
+          "match_id": 38032762
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 1279801,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            5000
+          ],
+          "last_update": "1726406637",
+          "match_stage": "final",
+          "match_name": "芝加哥天空 - VS - 凤凰城水星",
+          "group_name": "获胜者(含加时)",
+          "group_short_name": "Winner (Inc. Overtime)",
+          "id": 60403079,
+          "odds_id": 60403079,
+          "team_id": 2774669,
+          "name": "凤凰城水星",
+          "match_id": 38032762,
+          "odds": "1.64",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 1279801,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            5000
+          ],
+          "last_update": "1726406637",
+          "match_stage": "final",
+          "match_name": "芝加哥天空 - VS - 凤凰城水星",
+          "group_name": "获胜者(含加时)",
+          "group_short_name": "Winner (Inc. Overtime)",
+          "id": 60403078,
+          "odds_id": 60403078,
+          "team_id": 2774549,
+          "name": "芝加哥天空",
+          "match_id": 38032762,
+          "odds": "2.26",
+          "tag": "win"
+        }
+      ],
+      "play_count": "18"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 37667941,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38036605,
+      "enable_parlay": 0,
+      "game_name": "CS2",
+      "match_name": "Limitless - VS - Team Aether",
+      "match_short_name": "Limitless - VS - Team Aether",
+      "start_time": "2024-09-16 06:00:00",
+      "end_time": "2024-09-16 12:00:00",
+      "round": "bo3",
+      "tournament_name": "CCT北美系列",
+      "tournament_short_name": "CCT North America Series",
+      "team": [
+        {
+          "team_id": 16507,
+          "team_logo": "/file/8b701d1ccdb7363124f584e3350fc9f6.png",
+          "team_name": "Limitless",
+          "team_short_name": "Limitless",
+          "score": {},
+          "pos": 1,
+          "id": 38036606,
+          "match_id": 38036605
+        },
+        {
+          "team_id": 38013380,
+          "team_logo": "/file/c1a41b99d5e16ee9b4c8dc7738c450e0.png",
+          "team_name": "Team Aether",
+          "team_short_name": "Team Aether",
+          "score": {},
+          "pos": 2,
+          "id": 38036607,
+          "match_id": 38036605
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726371158",
+          "match_stage": "final",
+          "match_name": "Limitless - VS - Team Aether",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60378125,
+          "odds_id": 60378125,
+          "team_id": 16507,
+          "name": "Limitless",
+          "match_id": 38036605,
+          "odds": "1.30",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726371158",
+          "match_stage": "final",
+          "match_name": "Limitless - VS - Team Aether",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60378126,
+          "odds_id": 60378126,
+          "team_id": 38013380,
+          "name": "Team Aether",
+          "match_id": 38036605,
+          "odds": "3.40",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726371158",
+          "match_stage": "final",
+          "match_name": "Limitless - VS - Team Aether",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60378137,
+          "odds_id": 60378137,
+          "team_id": 16507,
+          "name": "Limitless",
+          "match_id": 38036605,
+          "odds": "1.69",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726371158",
+          "match_stage": "final",
+          "match_name": "Limitless - VS - Team Aether",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60378138,
+          "odds_id": 60378138,
+          "team_id": 38013380,
+          "name": "Team Aether",
+          "match_id": 38036605,
+          "odds": "2.12",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726371158",
+          "match_stage": "final",
+          "match_name": "Limitless - VS - Team Aether",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60378139,
+          "odds_id": 60378139,
+          "team_id": 16507,
+          "name": "Limitless",
+          "match_id": 38036605,
+          "odds": "1.69",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726371158",
+          "match_stage": "final",
+          "match_name": "Limitless - VS - Team Aether",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60378140,
+          "odds_id": 60378140,
+          "team_id": 38013380,
+          "name": "Team Aether",
+          "match_id": 38036605,
+          "odds": "2.12",
+          "tag": "win"
+        }
+      ],
+      "play_count": "135"
+    },
+    {
+      "game_id": 37197927,
+      "tournament_id": 37796009,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38037037,
+      "enable_parlay": 1,
+      "game_name": "无畏契约",
+      "match_name": "2GAME Esports - VS - M80",
+      "match_short_name": "2GAME Esports - VS - M80",
+      "start_time": "2024-09-16 06:00:00",
+      "end_time": "2024-09-16 12:00:00",
+      "round": "bo3",
+      "tournament_name": "无畏契约晋升赛美洲",
+      "tournament_short_name": "VALORANT Champions Tour Ascension Americas",
+      "team": [
+        {
+          "team_id": 37912360,
+          "team_logo": "/file/69b3d03206873058b6cf227ead251adb.png",
+          "team_name": "2GAME Esports",
+          "team_short_name": "2GAME Esports",
+          "score": {},
+          "pos": 1,
+          "id": 38037038,
+          "match_id": 38037037
+        },
+        {
+          "team_id": 37735621,
+          "team_logo": "/file/5fbf74c1d5010db5f0c3f13ab531ebf0.png",
+          "team_name": "M80",
+          "team_short_name": "M80",
+          "score": {},
+          "pos": 2,
+          "id": 38037039,
+          "match_id": 38037037
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16857,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            2000
+          ],
+          "last_update": "1726410545",
+          "match_stage": "final",
+          "match_name": "2GAME Esports - VS - M80",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60401423,
+          "odds_id": 60401423,
+          "team_id": 37912360,
+          "name": "2GAME Esports",
+          "match_id": 38037037,
+          "odds": "4.23",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16857,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            2000
+          ],
+          "last_update": "1726410545",
+          "match_stage": "final",
+          "match_name": "2GAME Esports - VS - M80",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60401424,
+          "odds_id": 60401424,
+          "team_id": 37735621,
+          "name": "M80",
+          "match_id": 38037037,
+          "odds": "1.21",
+          "tag": "win"
+        }
+      ],
+      "play_count": "97"
+    },
+    {
+      "game_id": 1072082,
+      "tournament_id": 38035441,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38037468,
+      "enable_parlay": 0,
+      "game_name": "篮球",
+      "match_name": "意大利体育(女) - VS - 马尔文(女)",
+      "match_short_name": "Sportiva Italiana(w) - VS - Malvin(w)",
+      "start_time": "2024-09-16 06:00:00",
+      "end_time": "2024-09-16 08:00:00",
+      "round": "bo1",
+      "tournament_name": "FIBA美洲女子篮球联赛",
+      "tournament_short_name": "FIBA Women's Basketball League Americas",
+      "team": [
+        {
+          "team_id": 38035445,
+          "team_logo": "",
+          "team_name": "意大利体育(女)",
+          "team_short_name": "Sportiva Italiana(w)",
+          "score": {},
+          "pos": 1,
+          "id": 38037469,
+          "match_id": 38037468
+        },
+        {
+          "team_id": 38035443,
+          "team_logo": "",
+          "team_name": "马尔文(女)",
+          "team_short_name": "Malvin(w)",
+          "score": {},
+          "pos": 2,
+          "id": 38037470,
+          "match_id": 38037468
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 1279801,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            3000
+          ],
+          "last_update": "1726423877",
+          "match_stage": "final",
+          "match_name": "意大利体育(女) - VS - 马尔文(女)",
+          "group_name": "获胜者(含加时)",
+          "group_short_name": "Winner (Inc. Overtime)",
+          "id": 60407630,
+          "odds_id": 60407630,
+          "team_id": 38035445,
+          "name": "意大利体育(女)",
+          "match_id": 38037468,
+          "odds": "2.08",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 1279801,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            3000
+          ],
+          "last_update": "1726423877",
+          "match_stage": "final",
+          "match_name": "意大利体育(女) - VS - 马尔文(女)",
+          "group_name": "获胜者(含加时)",
+          "group_short_name": "Winner (Inc. Overtime)",
+          "id": 60407631,
+          "odds_id": 60407631,
+          "team_id": 38035443,
+          "name": "马尔文(女)",
+          "match_id": 38037468,
+          "odds": "1.75",
+          "tag": "win"
+        }
+      ],
+      "play_count": "6"
+    },
+    {
+      "game_id": 1072082,
+      "tournament_id": 38035441,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38037471,
+      "enable_parlay": 0,
+      "game_name": "篮球",
+      "match_name": "费罗卡利尔(女) - VS - 佛罗里达联合队(女)",
+      "match_short_name": "Ferro Carril Oeste(w) - VS - Union Florida(w)",
+      "start_time": "2024-09-16 08:30:00",
+      "end_time": "2024-09-16 16:30:00",
+      "round": "bo4",
+      "tournament_name": "FIBA美洲女子篮球联赛",
+      "tournament_short_name": "FIBA Women's Basketball League Americas",
+      "team": [
+        {
+          "team_id": 38035444,
+          "team_logo": "/file/9a22367b845ee06a18283ff47acbcf9c.png",
+          "team_name": "费罗卡利尔(女)",
+          "team_short_name": "Ferro Carril Oeste(w)",
+          "score": {},
+          "pos": 1,
+          "id": 38037472,
+          "match_id": 38037471
+        },
+        {
+          "team_id": 38035442,
+          "team_logo": "",
+          "team_name": "佛罗里达联合队(女)",
+          "team_short_name": "Union Florida(w)",
+          "score": {},
+          "pos": 2,
+          "id": 38037473,
+          "match_id": 38037471
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 1279801,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            3000
+          ],
+          "last_update": "1726427181",
+          "match_stage": "final",
+          "match_name": "费罗卡利尔(女) - VS - 佛罗里达联合队(女)",
+          "group_name": "获胜者(含加时)",
+          "group_short_name": "Winner (Inc. Overtime)",
+          "id": 60407644,
+          "odds_id": 60407644,
+          "team_id": 38035444,
+          "name": "费罗卡利尔(女)",
+          "match_id": 38037471,
+          "odds": "1.90",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 1279801,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            3000
+          ],
+          "last_update": "1726427181",
+          "match_stage": "final",
+          "match_name": "费罗卡利尔(女) - VS - 佛罗里达联合队(女)",
+          "group_name": "获胜者(含加时)",
+          "group_short_name": "Winner (Inc. Overtime)",
+          "id": 60407645,
+          "odds_id": 60407645,
+          "team_id": 38035442,
+          "name": "佛罗里达联合队(女)",
+          "match_id": 38037471,
+          "odds": "1.90",
+          "tag": "win"
+        }
+      ],
+      "play_count": "18"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 37667941,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38036602,
+      "enable_parlay": 0,
+      "game_name": "CS2",
+      "match_name": "Detonate - VS - Maximum Ego",
+      "match_short_name": "Detonate - VS - Maximum Ego",
+      "start_time": "2024-09-16 09:00:00",
+      "end_time": "2024-09-16 15:00:00",
+      "round": "bo3",
+      "tournament_name": "CCT北美系列",
+      "tournament_short_name": "CCT North America Series",
+      "team": [
+        {
+          "team_id": 37493727,
+          "team_logo": "/file/e2cd892f89e09b240ee869c1d9831d3c.png",
+          "team_name": "Detonate",
+          "team_short_name": "Detonate",
+          "score": {},
+          "pos": 1,
+          "id": 38036603,
+          "match_id": 38036602
+        },
+        {
+          "team_id": 37894214,
+          "team_logo": "",
+          "team_name": "Maximum Ego",
+          "team_short_name": "Maximum Ego",
+          "score": {},
+          "pos": 2,
+          "id": 38036604,
+          "match_id": 38036602
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726420967",
+          "match_stage": "final",
+          "match_name": "Detonate - VS - Maximum Ego",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60377749,
+          "odds_id": 60377749,
+          "team_id": 37493727,
+          "name": "Detonate",
+          "match_id": 38036602,
+          "odds": "1.18",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726420967",
+          "match_stage": "final",
+          "match_name": "Detonate - VS - Maximum Ego",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60377750,
+          "odds_id": 60377750,
+          "team_id": 37894214,
+          "name": "Maximum Ego",
+          "match_id": 38036602,
+          "odds": "4.64",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726427759",
+          "match_stage": "final",
+          "match_name": "Detonate - VS - Maximum Ego",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60377762,
+          "odds_id": 60377762,
+          "team_id": 37894214,
+          "name": "Maximum Ego",
+          "match_id": 38036602,
+          "odds": "2.19",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726427759",
+          "match_stage": "final",
+          "match_name": "Detonate - VS - Maximum Ego",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60377761,
+          "odds_id": 60377761,
+          "team_id": 37493727,
+          "name": "Detonate",
+          "match_id": 38036602,
+          "odds": "1.63",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726427764",
+          "match_stage": "final",
+          "match_name": "Detonate - VS - Maximum Ego",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60377763,
+          "odds_id": 60377763,
+          "team_id": 37493727,
+          "name": "Detonate",
+          "match_id": 38036602,
+          "odds": "1.63",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726427764",
+          "match_stage": "final",
+          "match_name": "Detonate - VS - Maximum Ego",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60377764,
+          "odds_id": 60377764,
+          "team_id": 37894214,
+          "name": "Maximum Ego",
+          "match_id": 38036602,
+          "odds": "2.19",
+          "tag": "win"
+        }
+      ],
+      "play_count": "183"
+    },
+    {
+      "game_id": 37197927,
+      "tournament_id": 37796009,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38037040,
+      "enable_parlay": 1,
+      "game_name": "无畏契约",
+      "match_name": "All Knights - VS - TSM",
+      "match_short_name": "All Knights - VS - Team Solo Mid",
+      "start_time": "2024-09-16 09:00:00",
+      "end_time": "2024-09-16 15:00:00",
+      "round": "bo3",
+      "tournament_name": "无畏契约晋升赛美洲",
+      "tournament_short_name": "VALORANT Champions Tour Ascension Americas",
+      "team": [
+        {
+          "team_id": 37386463,
+          "team_logo": "/file/15b98860e42b576dfa8ee6371156e35c.png",
+          "team_name": "All Knights",
+          "team_short_name": "All Knights",
+          "score": {},
+          "pos": 1,
+          "id": 38037041,
+          "match_id": 38037040
+        },
+        {
+          "team_id": 37211580,
+          "team_logo": "/file/53c86fe74aac0101a3d1314cbe80e842.png",
+          "team_name": "TSM",
+          "team_short_name": "Team Solo Mid",
+          "score": {},
+          "pos": 2,
+          "id": 38037042,
+          "match_id": 38037040
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16857,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            2000
+          ],
+          "last_update": "1726400901",
+          "match_stage": "final",
+          "match_name": "All Knights - VS - TSM",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60401622,
+          "odds_id": 60401622,
+          "team_id": 37211580,
+          "name": "TSM",
+          "match_id": 38037040,
+          "odds": "1.40",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16857,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            2000
+          ],
+          "last_update": "1726400901",
+          "match_stage": "final",
+          "match_name": "All Knights - VS - TSM",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60401621,
+          "odds_id": 60401621,
+          "team_id": 37386463,
+          "name": "All Knights",
+          "match_id": 38037040,
+          "odds": "2.87",
+          "tag": "win"
+        }
+      ],
+      "play_count": "139"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 545745,
+      "tournament_logo": "/file/9c3ecef966aeb3eb14e12c8e9e71398b.png",
+      "status": 1,
+      "id": 38037477,
+      "enable_parlay": 0,
+      "game_name": "CS2",
+      "match_name": "Final Form - VS - undefined",
+      "match_short_name": "Final Form - VS - undefined",
+      "start_time": "2024-09-16 09:30:00",
+      "end_time": "2024-09-16 15:30:00",
+      "round": "bo3",
+      "tournament_name": "ESEA Advanced - 北美",
+      "tournament_short_name": "ESEA Advanced North America",
+      "team": [
+        {
+          "team_id": 37972135,
+          "team_logo": "/file/7dcadc8762992ef0d878140585645844.png",
+          "team_name": "Final Form",
+          "team_short_name": "Final Form",
+          "score": {},
+          "pos": 1,
+          "id": 38037478,
+          "match_id": 38037477
+        },
+        {
+          "team_id": 37724308,
+          "team_logo": "",
+          "team_name": "undefined",
+          "team_short_name": "undefined",
+          "score": {},
+          "pos": 2,
+          "id": 38037479,
+          "match_id": 38037477
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726425539",
+          "match_stage": "final",
+          "match_name": "Final Form - VS - undefined",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60407719,
+          "odds_id": 60407719,
+          "team_id": 37724308,
+          "name": "undefined",
+          "match_id": 38037477,
+          "odds": "1.45",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726425539",
+          "match_stage": "final",
+          "match_name": "Final Form - VS - undefined",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60407718,
+          "odds_id": 60407718,
+          "team_id": 37972135,
+          "name": "Final Form",
+          "match_id": 38037477,
+          "odds": "2.68",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726425539",
+          "match_stage": "final",
+          "match_name": "Final Form - VS - undefined",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60407731,
+          "odds_id": 60407731,
+          "team_id": 37724308,
+          "name": "undefined",
+          "match_id": 38037477,
+          "odds": "1.75",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726425539",
+          "match_stage": "final",
+          "match_name": "Final Form - VS - undefined",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60407730,
+          "odds_id": 60407730,
+          "team_id": 37972135,
+          "name": "Final Form",
+          "match_id": 38037477,
+          "odds": "2.03",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726425539",
+          "match_stage": "final",
+          "match_name": "Final Form - VS - undefined",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60407732,
+          "odds_id": 60407732,
+          "team_id": 37972135,
+          "name": "Final Form",
+          "match_id": 38037477,
+          "odds": "2.03",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726425539",
+          "match_stage": "final",
+          "match_name": "Final Form - VS - undefined",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60407733,
+          "odds_id": 60407733,
+          "team_id": 37724308,
+          "name": "undefined",
+          "match_id": 38037477,
+          "odds": "1.75",
+          "tag": "win"
+        }
+      ],
+      "play_count": "183"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 37318729,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38037430,
+      "enable_parlay": 0,
+      "game_name": "CS2",
+      "match_name": "Seight - VS - NightRaid",
+      "match_short_name": "Seight - VS - NightRaid",
+      "start_time": "2024-09-16 13:00:00",
+      "end_time": "2024-09-16 19:00:00",
+      "round": "bo3",
+      "tournament_name": "Esports Battle",
+      "tournament_short_name": "Esports Battle",
+      "team": [
+        {
+          "team_id": 37717654,
+          "team_logo": "/file/83b174d75cfb3f32978a6e4bdb59fc7a.png",
+          "team_name": "Seight",
+          "team_short_name": "Seight",
+          "score": {},
+          "pos": 1,
+          "id": 38037431,
+          "match_id": 38037430
+        },
+        {
+          "team_id": 37326712,
+          "team_logo": "/file/8504881930856458de1b430695f5505c.png",
+          "team_name": "NightRaid",
+          "team_short_name": "NightRaid",
+          "score": {},
+          "pos": 2,
+          "id": 38037432,
+          "match_id": 38037430
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417081",
+          "match_stage": "final",
+          "match_name": "Seight - VS - NightRaid",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60404831,
+          "odds_id": 60404831,
+          "team_id": 37717654,
+          "name": "Seight",
+          "match_id": 38037430,
+          "odds": "2.28",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417081",
+          "match_stage": "final",
+          "match_name": "Seight - VS - NightRaid",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60404832,
+          "odds_id": 60404832,
+          "team_id": 37326712,
+          "name": "NightRaid",
+          "match_id": 38037430,
+          "odds": "1.60",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417081",
+          "match_stage": "final",
+          "match_name": "Seight - VS - NightRaid",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60404844,
+          "odds_id": 60404844,
+          "team_id": 37326712,
+          "name": "NightRaid",
+          "match_id": 38037430,
+          "odds": "1.80",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417081",
+          "match_stage": "final",
+          "match_name": "Seight - VS - NightRaid",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60404843,
+          "odds_id": 60404843,
+          "team_id": 37717654,
+          "name": "Seight",
+          "match_id": 38037430,
+          "odds": "1.94",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417081",
+          "match_stage": "final",
+          "match_name": "Seight - VS - NightRaid",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60404845,
+          "odds_id": 60404845,
+          "team_id": 37717654,
+          "name": "Seight",
+          "match_id": 38037430,
+          "odds": "1.94",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417081",
+          "match_stage": "final",
+          "match_name": "Seight - VS - NightRaid",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60404846,
+          "odds_id": 60404846,
+          "team_id": 37326712,
+          "name": "NightRaid",
+          "match_id": 38037430,
+          "odds": "1.80",
+          "tag": "win"
+        }
+      ],
+      "play_count": "157"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 37318729,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38037433,
+      "enable_parlay": 0,
+      "game_name": "CS2",
+      "match_name": "NightRaid - VS - Seight",
+      "match_short_name": "NightRaid - VS - Seight",
+      "start_time": "2024-09-16 15:30:00",
+      "end_time": "2024-09-16 21:30:00",
+      "round": "bo3",
+      "tournament_name": "Esports Battle",
+      "tournament_short_name": "Esports Battle",
+      "team": [
+        {
+          "team_id": 37326712,
+          "team_logo": "/file/8504881930856458de1b430695f5505c.png",
+          "team_name": "NightRaid",
+          "team_short_name": "NightRaid",
+          "score": {},
+          "pos": 1,
+          "id": 38037434,
+          "match_id": 38037433
+        },
+        {
+          "team_id": 37717654,
+          "team_logo": "/file/83b174d75cfb3f32978a6e4bdb59fc7a.png",
+          "team_name": "Seight",
+          "team_short_name": "Seight",
+          "score": {},
+          "pos": 2,
+          "id": 38037435,
+          "match_id": 38037433
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417259",
+          "match_stage": "final",
+          "match_name": "NightRaid - VS - Seight",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60405163,
+          "odds_id": 60405163,
+          "team_id": 37326712,
+          "name": "NightRaid",
+          "match_id": 38037433,
+          "odds": "1.60",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417259",
+          "match_stage": "final",
+          "match_name": "NightRaid - VS - Seight",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60405164,
+          "odds_id": 60405164,
+          "team_id": 37717654,
+          "name": "Seight",
+          "match_id": 38037433,
+          "odds": "2.28",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417259",
+          "match_stage": "final",
+          "match_name": "NightRaid - VS - Seight",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60405176,
+          "odds_id": 60405176,
+          "team_id": 37717654,
+          "name": "Seight",
+          "match_id": 38037433,
+          "odds": "1.94",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417259",
+          "match_stage": "final",
+          "match_name": "NightRaid - VS - Seight",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60405175,
+          "odds_id": 60405175,
+          "team_id": 37326712,
+          "name": "NightRaid",
+          "match_id": 38037433,
+          "odds": "1.80",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417259",
+          "match_stage": "final",
+          "match_name": "NightRaid - VS - Seight",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60405177,
+          "odds_id": 60405177,
+          "team_id": 37326712,
+          "name": "NightRaid",
+          "match_id": 38037433,
+          "odds": "1.80",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417259",
+          "match_stage": "final",
+          "match_name": "NightRaid - VS - Seight",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60405178,
+          "odds_id": 60405178,
+          "team_id": 37717654,
+          "name": "Seight",
+          "match_id": 38037433,
+          "odds": "1.94",
+          "tag": "win"
+        }
+      ],
+      "play_count": "157"
+    },
+    {
+      "game_id": 1072049,
+      "tournament_id": 37752940,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38034615,
+      "enable_parlay": 1,
+      "game_name": "彩虹六号",
+      "match_name": "Circular Spheres - VS - Antic Esports",
+      "match_short_name": "Circular Spheres - VS - Antic Esports",
+      "start_time": "2024-09-16 16:00:00",
+      "end_time": "2024-09-16 18:00:00",
+      "round": "bo1",
+      "tournament_name": "大洋洲联赛",
+      "tournament_short_name": "Oceania League",
+      "team": [
+        {
+          "team_id": 37644219,
+          "team_logo": "/file/214d189dcce3dfdfc615a4f9663a675c.png",
+          "team_name": "Circular Spheres",
+          "team_short_name": "Circular Spheres",
+          "score": {},
+          "pos": 1,
+          "id": 38034616,
+          "match_id": 38034615
+        },
+        {
+          "team_id": 37644220,
+          "team_logo": "/file/f688192abb29ec4a2322b1464be3a272.png",
+          "team_name": "Antic Esports",
+          "team_short_name": "Antic Esports",
+          "score": {},
+          "pos": 2,
+          "id": 38034617,
+          "match_id": 38034615
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 1072674,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726231263",
+          "match_stage": "final",
+          "match_name": "Circular Spheres - VS - Antic Esports",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60333669,
+          "odds_id": 60333669,
+          "team_id": 37644220,
+          "name": "Antic Esports",
+          "match_id": 38034615,
+          "odds": "1.90",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 1072674,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726231263",
+          "match_stage": "final",
+          "match_name": "Circular Spheres - VS - Antic Esports",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60333668,
+          "odds_id": 60333668,
+          "team_id": 37644219,
+          "name": "Circular Spheres",
+          "match_id": 38034615,
+          "odds": "1.86",
+          "tag": "win"
+        }
+      ],
+      "play_count": "1"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 37847733,
+      "tournament_logo": "/file/14bdb8574a0ec40b26e58c2998e50a9c.png",
+      "status": 1,
+      "id": 38036795,
+      "enable_parlay": 1,
+      "game_name": "CS2",
+      "match_name": "B8 - VS - Team Sampi",
+      "match_short_name": "B8 - VS - Team Sampi",
+      "start_time": "2024-09-16 16:00:00",
+      "end_time": "2024-09-16 22:00:00",
+      "round": "bo3",
+      "tournament_name": "YaLLa Compass",
+      "tournament_short_name": "YaLLa Compass",
+      "team": [
+        {
+          "team_id": 37462694,
+          "team_logo": "/file/0a17a90f193a7ca037a84e29b9a39c03.png",
+          "team_name": "B8",
+          "team_short_name": "B8",
+          "score": {},
+          "pos": 1,
+          "id": 38036796,
+          "match_id": 38036795
+        },
+        {
+          "team_id": 37187980,
+          "team_logo": "/file/ffd4d20b93440aa48337927636bdcd0a.png",
+          "team_name": "Team Sampi",
+          "team_short_name": "Team Sampi",
+          "score": {},
+          "pos": 2,
+          "id": 38036797,
+          "match_id": 38036795
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726354605",
+          "match_stage": "final",
+          "match_name": "B8 - VS - Team Sampi",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60387440,
+          "odds_id": 60387440,
+          "team_id": 37462694,
+          "name": "B8",
+          "match_id": 38036795,
+          "odds": "1.25",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726354605",
+          "match_stage": "final",
+          "match_name": "B8 - VS - Team Sampi",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60387441,
+          "odds_id": 60387441,
+          "team_id": 37187980,
+          "name": "Team Sampi",
+          "match_id": 38036795,
+          "odds": "3.80",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 4,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726354640",
+          "match_stage": "final",
+          "match_name": "B8 - VS - Team Sampi",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60387452,
+          "odds_id": 60387452,
+          "team_id": 37462694,
+          "name": "B8",
+          "match_id": 38036795,
+          "odds": "1.67",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 4,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726354640",
+          "match_stage": "final",
+          "match_name": "B8 - VS - Team Sampi",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60387453,
+          "odds_id": 60387453,
+          "team_id": 37187980,
+          "name": "Team Sampi",
+          "match_id": 38036795,
+          "odds": "2.15",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 4,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726354640",
+          "match_stage": "final",
+          "match_name": "B8 - VS - Team Sampi",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60387454,
+          "odds_id": 60387454,
+          "team_id": 37462694,
+          "name": "B8",
+          "match_id": 38036795,
+          "odds": "1.67",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 4,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726354640",
+          "match_stage": "final",
+          "match_name": "B8 - VS - Team Sampi",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60387455,
+          "odds_id": 60387455,
+          "team_id": 37187980,
+          "name": "Team Sampi",
+          "match_id": 38036795,
+          "odds": "2.15",
+          "tag": "win"
+        }
+      ],
+      "play_count": "135"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 38037345,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38037346,
+      "enable_parlay": 0,
+      "game_name": "CS2",
+      "match_name": "L&G - VS - ADEPTS",
+      "match_short_name": "L&G - VS - ADEPTS",
+      "start_time": "2024-09-16 16:00:00",
+      "end_time": "2024-09-16 22:00:00",
+      "round": "bo3",
+      "tournament_name": "Galaxy Battle",
+      "tournament_short_name": "Galaxy Battle",
+      "team": [
+        {
+          "team_id": 37790801,
+          "team_logo": "/file/8226ea7781b2f4bf9bdc911aefef4293.png",
+          "team_name": "L&G",
+          "team_short_name": "L&G",
+          "score": {},
+          "pos": 1,
+          "id": 38037347,
+          "match_id": 38037346
+        },
+        {
+          "team_id": 37267231,
+          "team_logo": "/file/e20257aa908dad133ffab4e5e447d946.png",
+          "team_name": "ADEPTS",
+          "team_short_name": "ADEPTS",
+          "score": {},
+          "pos": 2,
+          "id": 38037348,
+          "match_id": 38037346
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726390203",
+          "match_stage": "final",
+          "match_name": "L&G - VS - ADEPTS",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60399424,
+          "odds_id": 60399424,
+          "team_id": 37790801,
+          "name": "L&G",
+          "match_id": 38037346,
+          "odds": "1.68",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726390203",
+          "match_stage": "final",
+          "match_name": "L&G - VS - ADEPTS",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60399425,
+          "odds_id": 60399425,
+          "team_id": 37267231,
+          "name": "ADEPTS",
+          "match_id": 38037346,
+          "odds": "2.14",
+          "tag": "win"
+        }
+      ],
+      "play_count": "18"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 37741051,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38037448,
+      "enable_parlay": 0,
+      "game_name": "CS2",
+      "match_name": "Apogee Esports - VS - NAVI Junior",
+      "match_short_name": "Apogee Esports - VS - NAVI Junior",
+      "start_time": "2024-09-16 16:00:00",
+      "end_time": "2024-09-16 22:00:00",
+      "round": "bo3",
+      "tournament_name": "欧洲职业联赛 - 次级联赛",
+      "tournament_short_name": "European Pro League Division 2",
+      "team": [
+        {
+          "team_id": 38027003,
+          "team_logo": "/file/6bd1df50f1ae87a0f1d5ab67961e7b12.png",
+          "team_name": "Apogee Esports",
+          "team_short_name": "Apogee Esports",
+          "score": {},
+          "pos": 1,
+          "id": 38037449,
+          "match_id": 38037448
+        },
+        {
+          "team_id": 37866963,
+          "team_logo": "/file/629508650806ba204ec881e634d7168c.png",
+          "team_name": "NAVI Junior",
+          "team_short_name": "NAVI Junior",
+          "score": {},
+          "pos": 2,
+          "id": 38037450,
+          "match_id": 38037448
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726428081",
+          "match_stage": "final",
+          "match_name": "Apogee Esports - VS - NAVI Junior",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60406562,
+          "odds_id": 60406562,
+          "team_id": 37866963,
+          "name": "NAVI Junior",
+          "match_id": 38037448,
+          "odds": "1.70",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726428081",
+          "match_stage": "final",
+          "match_name": "Apogee Esports - VS - NAVI Junior",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60406561,
+          "odds_id": 60406561,
+          "team_id": 38027003,
+          "name": "Apogee Esports",
+          "match_id": 38037448,
+          "odds": "2.11",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726428140",
+          "match_stage": "final",
+          "match_name": "Apogee Esports - VS - NAVI Junior",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60406574,
+          "odds_id": 60406574,
+          "team_id": 37866963,
+          "name": "NAVI Junior",
+          "match_id": 38037448,
+          "odds": "1.82",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726428140",
+          "match_stage": "final",
+          "match_name": "Apogee Esports - VS - NAVI Junior",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60406573,
+          "odds_id": 60406573,
+          "team_id": 38027003,
+          "name": "Apogee Esports",
+          "match_id": 38037448,
+          "odds": "1.95",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726428144",
+          "match_stage": "final",
+          "match_name": "Apogee Esports - VS - NAVI Junior",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60406576,
+          "odds_id": 60406576,
+          "team_id": 37866963,
+          "name": "NAVI Junior",
+          "match_id": 38037448,
+          "odds": "1.82",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726428144",
+          "match_stage": "final",
+          "match_name": "Apogee Esports - VS - NAVI Junior",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60406575,
+          "odds_id": 60406575,
+          "team_id": 38027003,
+          "name": "Apogee Esports",
+          "match_id": 38037448,
+          "odds": "1.95",
+          "tag": "win"
+        }
+      ],
+      "play_count": "183"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 37945448,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38036936,
+      "enable_parlay": 0,
+      "game_name": "CS2",
+      "match_name": "Insilio - VS - The Suspect",
+      "match_short_name": "Insilio - VS - The Suspect",
+      "start_time": "2024-09-16 16:30:00",
+      "end_time": "2024-09-16 22:30:00",
+      "round": "bo3",
+      "tournament_name": "CCT欧洲系列",
+      "tournament_short_name": "CCT European Series",
+      "team": [
+        {
+          "team_id": 37529889,
+          "team_logo": "/file/1001152beb5032b8b6744f41d84503c3.png",
+          "team_name": "Insilio",
+          "team_short_name": "Insilio",
+          "score": {},
+          "pos": 1,
+          "id": 38036937,
+          "match_id": 38036936
+        },
+        {
+          "team_id": 37861308,
+          "team_logo": "",
+          "team_name": "The Suspect",
+          "team_short_name": "The Suspect",
+          "score": {},
+          "pos": 2,
+          "id": 38036938,
+          "match_id": 38036936
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726415444",
+          "match_stage": "final",
+          "match_name": "Insilio - VS - The Suspect",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60404257,
+          "odds_id": 60404257,
+          "team_id": 37529889,
+          "name": "Insilio",
+          "match_id": 38036936,
+          "odds": "1.35",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726415444",
+          "match_stage": "final",
+          "match_name": "Insilio - VS - The Suspect",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60404258,
+          "odds_id": 60404258,
+          "team_id": 37861308,
+          "name": "The Suspect",
+          "match_id": 38036936,
+          "odds": "3.10",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726423362",
+          "match_stage": "final",
+          "match_name": "Insilio - VS - The Suspect",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60404269,
+          "odds_id": 60404269,
+          "team_id": 37529889,
+          "name": "Insilio",
+          "match_id": 38036936,
+          "odds": "1.80",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726423362",
+          "match_stage": "final",
+          "match_name": "Insilio - VS - The Suspect",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60404270,
+          "odds_id": 60404270,
+          "team_id": 37861308,
+          "name": "The Suspect",
+          "match_id": 38036936,
+          "odds": "1.97",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726423377",
+          "match_stage": "final",
+          "match_name": "Insilio - VS - The Suspect",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60404271,
+          "odds_id": 60404271,
+          "team_id": 37529889,
+          "name": "Insilio",
+          "match_id": 38036936,
+          "odds": "1.65",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726423377",
+          "match_stage": "final",
+          "match_name": "Insilio - VS - The Suspect",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60404272,
+          "odds_id": 60404272,
+          "team_id": 37861308,
+          "name": "The Suspect",
+          "match_id": 38036936,
+          "odds": "2.19",
+          "tag": "win"
+        }
+      ],
+      "play_count": "277"
+    },
+    {
+      "game_id": 70,
+      "tournament_id": 37523615,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38035362,
+      "enable_parlay": 1,
+      "game_name": "英雄联盟",
+      "match_name": "狂热 - VS - 护盾电池",
+      "match_short_name": "Fever Gaming - VS - SHB",
+      "start_time": "2024-09-16 17:00:00",
+      "end_time": "2024-09-17 03:00:00",
+      "round": "bo5",
+      "tournament_name": "LCC解说主持杯",
+      "tournament_short_name": "Caster and Host Cup",
+      "team": [
+        {
+          "team_id": 38030698,
+          "team_logo": "/file/9f5a58bd636036eba7b0481ff9be97cd.png",
+          "team_name": "狂热",
+          "team_short_name": "Fever Gaming",
+          "score": {},
+          "pos": 1,
+          "id": 38035363,
+          "match_id": 38035362
+        },
+        {
+          "team_id": 37697742,
+          "team_logo": "/file/b9c1dc12f69d41a059e19eae552afd57.png",
+          "team_name": "护盾电池",
+          "team_short_name": "SHB",
+          "score": {},
+          "pos": 2,
+          "id": 38035364,
+          "match_id": 38035362
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 18280,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            3000
+          ],
+          "last_update": "1726427496",
+          "match_stage": "final",
+          "match_name": "狂热 - VS - 护盾电池",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60353546,
+          "odds_id": 60353546,
+          "team_id": 38030698,
+          "name": "狂热",
+          "match_id": 38035362,
+          "odds": "1.35",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 18280,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            3000
+          ],
+          "last_update": "1726427496",
+          "match_stage": "final",
+          "match_name": "狂热 - VS - 护盾电池",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60353547,
+          "odds_id": 60353547,
+          "team_id": 37697742,
+          "name": "护盾电池",
+          "match_id": 38035362,
+          "odds": "3.10",
+          "tag": "win"
+        }
+      ],
+      "play_count": "314"
+    },
+    {
+      "game_id": 1072049,
+      "tournament_id": 37752940,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38034618,
+      "enable_parlay": 1,
+      "game_name": "彩虹六号",
+      "match_name": "Odium - VS - Gaimin Gladiators",
+      "match_short_name": "Odium - VS - Gaimin Gladiators",
+      "start_time": "2024-09-16 17:10:00",
+      "end_time": "2024-09-16 19:10:00",
+      "round": "bo1",
+      "tournament_name": "大洋洲联赛",
+      "tournament_short_name": "Oceania League",
+      "team": [
+        {
+          "team_id": 37508414,
+          "team_logo": "",
+          "team_name": "Odium",
+          "team_short_name": "Odium",
+          "score": {},
+          "pos": 1,
+          "id": 38034619,
+          "match_id": 38034618
+        },
+        {
+          "team_id": 37604889,
+          "team_logo": "/file/5304c16da2aeb2d5d0fbd7d9163bffe4.png",
+          "team_name": "Gaimin Gladiators",
+          "team_short_name": "Gaimin Gladiators",
+          "score": {},
+          "pos": 2,
+          "id": 38034620,
+          "match_id": 38034618
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 1072674,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726134337",
+          "match_stage": "final",
+          "match_name": "Odium - VS - Gaimin Gladiators",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60333671,
+          "odds_id": 60333671,
+          "team_id": 37604889,
+          "name": "Gaimin Gladiators",
+          "match_id": 38034618,
+          "odds": "1.16",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 1072674,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726134337",
+          "match_stage": "final",
+          "match_name": "Odium - VS - Gaimin Gladiators",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60333670,
+          "odds_id": 60333670,
+          "team_id": 37508414,
+          "name": "Odium",
+          "match_id": 38034618,
+          "odds": "4.98",
+          "tag": "win"
+        }
+      ],
+      "play_count": "1"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 38036257,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38037257,
+      "enable_parlay": 0,
+      "game_name": "CS2",
+      "match_name": "Nemiga - VS - BOGATYRI",
+      "match_short_name": "Nemiga - VS - BOGATYRI",
+      "start_time": "2024-09-16 18:00:00",
+      "end_time": "2024-09-17 00:00:00",
+      "round": "bo3",
+      "tournament_name": "FAST杯CSGORUN杯",
+      "tournament_short_name": "FASTCUP CSGORUN Cup",
+      "team": [
+        {
+          "team_id": 16333,
+          "team_logo": "/file/eaacf0e162d7e4da6d29113d4d78a223.png",
+          "team_name": "Nemiga",
+          "team_short_name": "Nemiga",
+          "score": {},
+          "pos": 1,
+          "id": 38037258,
+          "match_id": 38037257
+        },
+        {
+          "team_id": 38032629,
+          "team_logo": "",
+          "team_name": "BOGATYRI",
+          "team_short_name": "BOGATYRI",
+          "score": {},
+          "pos": 2,
+          "id": 38037259,
+          "match_id": 38037257
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726377577",
+          "match_stage": "final",
+          "match_name": "Nemiga - VS - BOGATYRI",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60397485,
+          "odds_id": 60397485,
+          "team_id": 38032629,
+          "name": "BOGATYRI",
+          "match_id": 38037257,
+          "odds": "6.50",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726377577",
+          "match_stage": "final",
+          "match_name": "Nemiga - VS - BOGATYRI",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60397484,
+          "odds_id": 60397484,
+          "team_id": 16333,
+          "name": "Nemiga",
+          "match_id": 38037257,
+          "odds": "1.10",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726418138",
+          "match_stage": "final",
+          "match_name": "Nemiga - VS - BOGATYRI",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60397488,
+          "odds_id": 60397488,
+          "team_id": 16333,
+          "name": "Nemiga",
+          "match_id": 38037257,
+          "odds": "1.39",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726418138",
+          "match_stage": "final",
+          "match_name": "Nemiga - VS - BOGATYRI",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60397489,
+          "odds_id": 60397489,
+          "team_id": 38032629,
+          "name": "BOGATYRI",
+          "match_id": 38037257,
+          "odds": "2.91",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726396235",
+          "match_stage": "final",
+          "match_name": "Nemiga - VS - BOGATYRI",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60397490,
+          "odds_id": 60397490,
+          "team_id": 16333,
+          "name": "Nemiga",
+          "match_id": 38037257,
+          "odds": "1.48",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726396235",
+          "match_stage": "final",
+          "match_name": "Nemiga - VS - BOGATYRI",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60397491,
+          "odds_id": 60397491,
+          "team_id": 38032629,
+          "name": "BOGATYRI",
+          "match_id": 38037257,
+          "odds": "2.58",
+          "tag": "win"
+        }
+      ],
+      "play_count": "130"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 38036257,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38037260,
+      "enable_parlay": 0,
+      "game_name": "CS2",
+      "match_name": "CYBERSHOKE Esports - VS - WW",
+      "match_short_name": "CYBERSHOKE Esports - VS - WW",
+      "start_time": "2024-09-16 18:00:00",
+      "end_time": "2024-09-17 00:00:00",
+      "round": "bo3",
+      "tournament_name": "FAST杯CSGORUN杯",
+      "tournament_short_name": "FASTCUP CSGORUN Cup",
+      "team": [
+        {
+          "team_id": 37824996,
+          "team_logo": "/file/964571c6abb3204997f2bd72c69a1e49.png",
+          "team_name": "CYBERSHOKE Esports",
+          "team_short_name": "CYBERSHOKE Esports",
+          "score": {},
+          "pos": 1,
+          "id": 38037261,
+          "match_id": 38037260
+        },
+        {
+          "team_id": 38032610,
+          "team_logo": "",
+          "team_name": "WW",
+          "team_short_name": "WW",
+          "score": {},
+          "pos": 2,
+          "id": 38037262,
+          "match_id": 38037260
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726377692",
+          "match_stage": "final",
+          "match_name": "CYBERSHOKE Esports - VS - WW",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60397744,
+          "odds_id": 60397744,
+          "team_id": 37824996,
+          "name": "CYBERSHOKE Esports",
+          "match_id": 38037260,
+          "odds": "1.10",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726377692",
+          "match_stage": "final",
+          "match_name": "CYBERSHOKE Esports - VS - WW",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60397745,
+          "odds_id": 60397745,
+          "team_id": 38032610,
+          "name": "WW",
+          "match_id": 38037260,
+          "odds": "6.50",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726383185",
+          "match_stage": "final",
+          "match_name": "CYBERSHOKE Esports - VS - WW",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60397748,
+          "odds_id": 60397748,
+          "team_id": 37824996,
+          "name": "CYBERSHOKE Esports",
+          "match_id": 38037260,
+          "odds": "1.43",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726383185",
+          "match_stage": "final",
+          "match_name": "CYBERSHOKE Esports - VS - WW",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60397749,
+          "odds_id": 60397749,
+          "team_id": 38032610,
+          "name": "WW",
+          "match_id": 38037260,
+          "odds": "2.75",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726383185",
+          "match_stage": "final",
+          "match_name": "CYBERSHOKE Esports - VS - WW",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60397750,
+          "odds_id": 60397750,
+          "team_id": 37824996,
+          "name": "CYBERSHOKE Esports",
+          "match_id": 38037260,
+          "odds": "1.43",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726383185",
+          "match_stage": "final",
+          "match_name": "CYBERSHOKE Esports - VS - WW",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60397751,
+          "odds_id": 60397751,
+          "team_id": 38032610,
+          "name": "WW",
+          "match_id": 38037260,
+          "odds": "2.75",
+          "tag": "win"
+        }
+      ],
+      "play_count": "130"
+    },
+    {
+      "game_id": 140,
+      "tournament_id": 37318729,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38037436,
+      "enable_parlay": 0,
+      "game_name": "CS2",
+      "match_name": "Gameinside - VS - Rembaza",
+      "match_short_name": "Gameinside - VS - Rembaza",
+      "start_time": "2024-09-16 18:00:00",
+      "end_time": "2024-09-17 00:00:00",
+      "round": "bo3",
+      "tournament_name": "Esports Battle",
+      "tournament_short_name": "Esports Battle",
+      "team": [
+        {
+          "team_id": 37227806,
+          "team_logo": "/file/64892c9ef3c468c809a37df53a06a8ca.png",
+          "team_name": "Gameinside",
+          "team_short_name": "Gameinside",
+          "score": {},
+          "pos": 1,
+          "id": 38037437,
+          "match_id": 38037436
+        },
+        {
+          "team_id": 37318727,
+          "team_logo": "/file/2e4633fd43890792ba55e2d89a830a4d.png",
+          "team_name": "Rembaza",
+          "team_short_name": "Rembaza",
+          "score": {},
+          "pos": 2,
+          "id": 38037438,
+          "match_id": 38037436
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417501",
+          "match_stage": "final",
+          "match_name": "Gameinside - VS - Rembaza",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60405501,
+          "odds_id": 60405501,
+          "team_id": 37227806,
+          "name": "Gameinside",
+          "match_id": 38037436,
+          "odds": "1.70",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 16847,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417501",
+          "match_stage": "final",
+          "match_name": "Gameinside - VS - Rembaza",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60405502,
+          "odds_id": 60405502,
+          "team_id": 37318727,
+          "name": "Rembaza",
+          "match_id": 38037436,
+          "odds": "2.11",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417501",
+          "match_stage": "final",
+          "match_name": "Gameinside - VS - Rembaza",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60405513,
+          "odds_id": 60405513,
+          "team_id": 37227806,
+          "name": "Gameinside",
+          "match_id": 38037436,
+          "odds": "1.82",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426940,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417501",
+          "match_stage": "final",
+          "match_name": "Gameinside - VS - Rembaza",
+          "group_name": "炸弹爆炸胜利次数最多(不含加时赛)",
+          "group_short_name": "Most Bomb Detonation Win (Not Incl. Overtime)",
+          "id": 60405514,
+          "odds_id": 60405514,
+          "team_id": 37318727,
+          "name": "Rembaza",
+          "match_id": 38037436,
+          "odds": "1.92",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417501",
+          "match_stage": "final",
+          "match_name": "Gameinside - VS - Rembaza",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60405515,
+          "odds_id": 60405515,
+          "team_id": 37227806,
+          "name": "Gameinside",
+          "match_id": 38037436,
+          "odds": "1.82",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 37426953,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            500
+          ],
+          "last_update": "1726417501",
+          "match_stage": "final",
+          "match_name": "Gameinside - VS - Rembaza",
+          "group_name": "炸弹拆除次数最多(不含加时赛)",
+          "group_short_name": "Most Defused Bomb (Not Incl. Overtime)",
+          "id": 60405516,
+          "odds_id": 60405516,
+          "team_id": 37318727,
+          "name": "Rembaza",
+          "match_id": 38037436,
+          "odds": "1.92",
+          "tag": "win"
+        }
+      ],
+      "play_count": "157"
+    },
+    {
+      "game_id": 1072049,
+      "tournament_id": 37752940,
+      "tournament_logo": "",
+      "status": 1,
+      "id": 38034621,
+      "enable_parlay": 1,
+      "game_name": "彩虹六号",
+      "match_name": "Prodigy - VS - Chiefs Esports Club",
+      "match_short_name": "Prodigy - VS - Chiefs Esports Club",
+      "start_time": "2024-09-16 18:20:00",
+      "end_time": "2024-09-16 20:20:00",
+      "round": "bo1",
+      "tournament_name": "大洋洲联赛",
+      "tournament_short_name": "Oceania League",
+      "team": [
+        {
+          "team_id": 38019191,
+          "team_logo": "",
+          "team_name": "Prodigy",
+          "team_short_name": "Prodigy",
+          "score": {},
+          "pos": 1,
+          "id": 38034622,
+          "match_id": 38034621
+        },
+        {
+          "team_id": 37381607,
+          "team_logo": "/file/cbaea14371161220479902d3343140f2.png",
+          "team_name": "Chiefs Esports Club",
+          "team_short_name": "Chiefs Esports Club",
+          "score": {},
+          "pos": 2,
+          "id": 38034623,
+          "match_id": 38034621
+        }
+      ],
+      "odds": [
+        {
+          "odds_group_id": 1072674,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726243378",
+          "match_stage": "final",
+          "match_name": "Prodigy - VS - Chiefs Esports Club",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60333673,
+          "odds_id": 60333673,
+          "team_id": 37381607,
+          "name": "Chiefs Esports Club",
+          "match_id": 38034621,
+          "odds": "1.56",
+          "tag": "win"
+        },
+        {
+          "odds_group_id": 1072674,
+          "value": "",
+          "win": -1,
+          "status": 1,
+          "bet_limit": [
+            10,
+            1000
+          ],
+          "last_update": "1726243378",
+          "match_stage": "final",
+          "match_name": "Prodigy - VS - Chiefs Esports Club",
+          "group_name": "获胜者",
+          "group_short_name": "Winner",
+          "id": 60333672,
+          "odds_id": 60333672,
+          "team_id": 38019191,
+          "name": "Prodigy",
+          "match_id": 38034621,
+          "odds": "2.37",
+          "tag": "win"
+        }
+      ],
+      "play_count": "1"
+    }
+  ],
+  "etag": "66dcde1bb6414ee2af56fa9c2c658befb6685d80"
+}
